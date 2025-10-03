@@ -1,0 +1,44 @@
+Introduction 
+
+Time-series anomaly detection has been widely studied in domains such as finance, cybersecurity, and industrial systems, 
+where identifying deviations from expected correlations is essential for risk management and decision-making (Chandola et al., 2009; Ahmed et al., 2016). 
+Recent advances have shown the effectiveness of correlation-based methods and machine learning techniques in detecting abnormal behaviors in stock market data, 
+enabling the identification of outliers and systemic risks (Braei & Wagner, 2020; Li et al., 2018). 
+Similarly, climate monitoring networks generate large amounts of multivariate time-series data from sensors that measure precipitation, wind speed, temperature, 
+and other atmospheric variables. The reliability of these datasets is crucial for downstream applications such as weather forecasting, climate modelling, and 
+environmental impact assessments. However, environmental monitoring instruments are prone to faults, calibration drift, and data loss, which can lead to spurious 
+anomalies and compromise data quality (Jombo et al., 2024). Detecting anomalies in climate data is therefore not only a matter of identifying extreme weather patterns 
+but also of ensuring the integrity of the instruments themselves. 
+We propose to adapt methodologies originally developed for portfolio risk analysis in financial markets, where anomalies are detected through correlation patterns 
+and clustering of assets, to the domain of climate data. By modelling correlations among climatic variables and applying anomaly detection techniques, we aim to 
+identify abnormal deviations that may indicate potential sensor malfunctions or recording errors. Such an approach can support the development of robust early-warning 
+systems for sensor quality assurance, thereby improving the reliability of climate datasets and enabling more accurate predictive models for environmental research and 
+policymaking (Papadimitriou et al., 2002; Xu et al., 2018; Braei & Wagner, 2020). 
+
+ 
+
+ For that reason, the project's objective can only be reached if the following steps are followed: 
+
+1) Identify the best variables to analyse and find outliers with (as a lot of stations only have 3 out of the possible 6 variables available);
+(Quantidade de precipitação, Temperature média, Húmida Relativa média, Velocidade do vento média) 
+2) Load the data for Lisbon (as a trial run): There are a lot of stations near each other, so it is possible to understand if our idea works by simply trying to 
+understand our possible outliers within one station and compare them with other stations nearby; 
+(Estação Amoreiras, Estação Tapada da Ajuda e Estação Geofísico) 
+3) Use the algorithms discussed in the Bachelor's project to see which one works best with the data we provided (if any. If not, find others. Also, based on the data history for each
+station, use sickit-learn to predict possible issues with that station in the future (sort of as an awareness).
+4) Observe the results and understand if this can be scalable for other regions in Portugal (like Porto, Alentejo, Algarve, Madeira, Açores....)                                                                                                              
+                                                                                                        
+
+References 
+
+Ahmed, M., Mahmood, A. N., & Hu, J. (2016). A survey of network anomaly detection techniques. Journal of Network and Computer Applications, 60, 19–31.  
+Braei, M., & Wagner, S. (2020). Anomaly Detection in Univariate Time-series: A Survey on the State-of-the-Art. arXiv preprint arXiv:2004.00433.  
+Chandola, V., Banerjee, A., & Kumar, V. (2009). Anomaly Detection: A Survey. ACM Computing Surveys, 41(3), 1–58.  
+Jombo, Gbanaibolou & Zhang, Yu & Lu, Ningyun. (2024). Sensor Fault Detection and Diagnosis: Methods and Challenges. 
+Li, D., Chen, D., Jin, B., Shi, L., Goh, J., & Ng, S. (2018). MAD-GAN: Multivariate Anomaly Detection for Time Series Data with Generative Adversarial Networks. ICANN 2018.  
+Papadimitriou, S., Kitagawa, H., Gibbons, P. B., & Faloutsos, C. (2002). LOCI: Fast Outlier Detection Using the Local Correlation Integral. ICDE 2002.  
+Xu, H., Chen, W., Zhao, N., et al. (2018). Unsupervised Anomaly Detection via Variational Auto-Encoder for Seasonal KPIs in Web Applications. WWW '18.  
+
+ 
+
+ 
